@@ -53,7 +53,6 @@ console.log("Soru 3.3");
 console.log(tekSayilar);
 
 
-// --- 4. reduce ile Hesaplamalar ---
 const toplam = sayilar.reduce((acc, curr) => acc + curr, 0);
 console.log("Soru 4.1");
 console.log(toplam);
